@@ -5,21 +5,31 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:netlify": "netlify dev",
+    "dev:full": "netlify dev",
     "build": "vite build",
     "preview": "vite preview"
   },
-  "keywords": ["pdf", "merge", "tools", "react"],
+  "keywords": [
+    "pdf",
+    "merge",
+    "tools",
+    "react",
+    "word-counter",
+    "text-analysis"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {
+    "pdf-lib": "^1.17.1",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "pdf-lib": "^1.17.1"
+    "react-dom": "^18.2.0"
   },
   "devDependencies": {
     "@types/react": "^18.2.43",
     "@types/react-dom": "^18.2.17",
     "@vitejs/plugin-react": "^4.2.1",
+    "netlify-cli": "^17.0.0",
     "vite": "^5.0.8"
   }
 }
